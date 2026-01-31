@@ -45,5 +45,19 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<!-- Permissions for Camera (image_picker, mobile_scanner) -->
+	<key>NSCameraUsageDescription</key>
+	<string>K-Store necesita acceso a tu cámara para escanear códigos de barras y tomar fotos de productos.</string>
+	<!-- Permissions for Photo Library (image_picker, file_picker) -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>K-Store necesita acceso a tu galería de fotos para seleccionar imágenes de productos.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>K-Store necesita permiso para guardar imágenes en tu galería.</string>
+	<!-- Permissions for Microphone (speech_to_text) -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>K-Store necesita acceso al micrófono para usar reconocimiento de voz.</string>
+	<!-- Permissions for Speech Recognition (speech_to_text) -->
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>K-Store necesita acceso al reconocimiento de voz para dictado por voz.</string>
 </dict>
 </plist>
